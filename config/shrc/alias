@@ -16,7 +16,8 @@ alias ssha="ssh $ssh_args"
 export ssh_args
 
 alias t="todo.sh"
-alias tq="teams --quit; rm -f $HOME/.config/autostart/teams.desktop"
+#alias tq="teams --quit; rm -f $HOME/.config/autostart/teams.desktop"
+alias tg="telegram-send"
 
 # mc related from Debian
 if [ -f /usr/lib/mc/mc.sh ]; then
